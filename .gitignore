@@ -1,0 +1,12 @@
+node_modules
+.next
+dist
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.amp/in/artifacts
+.amp/in/orb-backup
+.amp/in/assignment
+.data
+.amp/portals
